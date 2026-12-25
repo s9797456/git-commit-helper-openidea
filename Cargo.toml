@@ -1,0 +1,21 @@
+[package]
+name = "openidea-plugin-s9797456-commit-helper"
+version = "0.2.3"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+openidea-plugin = { path = "/tmp/oi-cargo/git/checkouts/openidea-7faf5f9c9e6a9886/7e204e1/sdk/rust/openidea-plugin" }
+serde_json = "1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+codegen-units = 1
+panic = "abort"
