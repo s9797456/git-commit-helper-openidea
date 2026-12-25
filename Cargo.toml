@@ -10,7 +10,7 @@ publish = false
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-openidea-plugin = { path = "/tmp/oi-cargo/git/checkouts/openidea-7faf5f9c9e6a9886/7e204e1/sdk/rust/openidea-plugin" }
+openidea-plugin = { git = "https://github.com/l0ng-ai/openidea", tag = "v0.1.63" }
 serde_json = "1"
 
 [profile.release]
